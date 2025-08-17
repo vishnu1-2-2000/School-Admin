@@ -1,0 +1,171 @@
+.podium-card {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.podium__head {
+  padding: 10px 0;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  margin-bottom: 20px;
+}
+
+.podium__title {
+  font-size: 24px;
+  color: #2c3e50;
+  font-weight: 700;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.podium__title-icon {
+  color: #ffd700; /* Gold color for trophy icon */
+  font-size: 20px;
+}
+
+.podium__body {
+  padding: 0 10px;
+}
+
+.podium__bars {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  border-radius: 10px;
+  align-items: flex-end;
+  min-height: 200px; /* Ensures space for bars */
+}
+
+.podium__bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100px;
+  position: relative;
+  border-radius: 8px; /* Added border-radius for all bars */
+}
+
+.podium__bar-fill {
+  width: 80%;
+  border-radius: 5px;
+  margin: 0 auto;
+  transition: height 0.3s ease;
+}
+
+.podium__student-image {
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  margin-bottom: 10px; /* Space between image and bar */
+  border: 3px solid #3498db;
+}
+
+.podium-1 .podium__bar-fill {
+  background: linear-gradient(45deg, #ffd700, #f1c40f); /* Gold gradient for 1st */
+}
+
+.podium-2 .podium__bar-fill {
+  background: linear-gradient(45deg, #c0c0c0, #95a5a6); /* Silver gradient for 2nd */
+}
+
+.podium-3 .podium__bar-fill {
+  background: linear-gradient(45deg, #cd7f32, #a66a28); /* Bronze gradient for 3rd */
+}
+
+.podium-1 {
+
+  background-color: #7f8c8d;
+  order: 2; /* Center (1st place) */
+}
+
+.podium-2 {
+
+  background-color: #cd7f32;
+  order: 1; /* Left (2nd place) */
+}
+
+.podium-3 {
+  
+  background-color: #f1c40f;
+  order: 3; /* Right (3rd place) */
+}
+
+.podium-1 .podium__student-name,
+.podium-1 .podium__student-details {
+  color: #ffffff; /* White text for 1st place */
+}
+
+.podium-2 .podium__student-name,
+.podium-2 .podium__student-details {
+  color: #ffffff; /* White text for 2nd place */
+}
+
+.podium-3 .podium__student-name,
+.podium-3 .podium__student-details {
+  color: #ffffff; /* White text for 3rd place */
+}
+
+.podium__info {
+  margin-top: 10px;
+}
+
+.podium__student-name {
+  margin: 0;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.podium__student-details {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .podium-card {
+    padding: 15px;
+  }
+
+  .podium__head {
+    padding: 8px 0;
+  }
+
+  .podium__title {
+    font-size: 20px;
+  }
+
+  .podium__title-icon {
+    font-size: 18px;
+  }
+
+  .podium__bars {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    min-height: auto;
+  }
+
+  .podium__bar {
+    width: 80%;
+    max-width: 100px;
+  }
+
+  .podium__student-image {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 8px;
+  }
+
+  .podium-1, .podium-2, .podium-3 {
+    order: initial; /* Reset order for mobile */
+  }
+}

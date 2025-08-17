@@ -1,0 +1,160 @@
+.student-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+  max-width: 250px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+}
+
+.student-card-content {
+  display: flex;
+  align-items: center;
+}
+
+.student-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e2e8f0;
+  margin-right: 15px;
+}
+
+.student-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.student-details .student-name {
+  font-size: 1.2rem;
+  margin: 0 0 5px;
+  color: #2d3748;
+}
+
+.student-details .class-accuracy {
+  font-size: 0.9rem;
+  color: #4a5568;
+  margin: 2px 0;
+}
+
+.student-details .class-accuracy .high-accuracy {
+  color: #2ecc71; /* Green for accuracy >= 90% */
+  font-weight: 500;
+}
+
+.student-details .class-accuracy .low-accuracy {
+  color: #4fc3f7; /* Light blue for accuracy < 90% */
+  font-weight: 500;
+}
+
+.student-details span {
+  font-size: 0.9rem;
+  color: #4a5568;
+  margin: 2px 0;
+}
+
+.eye-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #3182ce;
+  font-size: 1.2rem;
+  align-self: flex-end;
+  padding: 5px;
+  margin-top: 10px;
+}
+
+.eye-button:hover {
+  color: #2b6cb0;
+}
+
+/* Tablet screens */
+@media (max-width: 768px) {
+  .student-card {
+    padding: 16px;
+    max-width: 200px;
+  }
+
+  .student-image {
+    width: 64px;
+    height: 64px;
+    margin-right: 12px;
+  }
+
+  .student-details .student-name {
+    font-size: 1rem;
+  }
+
+  .student-details .class-accuracy,
+  .student-details span {
+    font-size: 0.85rem;
+  }
+
+  .eye-button {
+    font-size: 1rem;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 480px) {
+  .student-card {
+    padding: 12px;
+    max-width: 100%;
+  }
+
+  .student-image {
+    width: 56px;
+    height: 56px;
+    margin-right: 10px;
+  }
+
+  .student-details .student-name {
+    font-size: 0.9rem;
+  }
+
+  .student-details .class-accuracy,
+  .student-details span {
+    font-size: 0.8rem;
+  }
+
+  .eye-button {
+    font-size: 0.9rem;
+    margin-top: 8px;
+  }
+}
+
+/* Very small screens */
+@media (max-width: 360px) {
+  .student-card {
+    padding: 10px;
+  }
+
+  .student-image {
+    width: 48px;
+    height: 48px;
+    margin-right: 8px;
+  }
+
+  .student-details .student-name {
+    font-size: 0.85rem;
+  }
+
+  .student-details .class-accuracy,
+  .student-details span {
+    font-size: 0.75rem;
+  }
+
+  .eye-button {
+    font-size: 0.85rem;
+    margin-top: 6px;
+  }
+}

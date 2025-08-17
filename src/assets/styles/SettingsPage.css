@@ -1,0 +1,111 @@
+.settings-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #f7f9fc;
+  font-family: Arial, sans-serif;
+}
+
+.settings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.settings-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e0e0e0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 15px;
+  color: #718096;
+  font-size: 14px;
+}
+
+input,
+select {
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #ffffff;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 15px;
+  background: #5b9caf;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+  text-align: center;
+}
+
+button:hover {
+  background: #050378;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.button-group-row {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.button-group-row button {
+  width: 45%;
+  margin-bottom: 10px;
+}
+
+.button-group button {
+  width: 45%;
+  margin-bottom: 10px;
+}
+
+.full-width-button {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.notification-item {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.notification-item input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+.school-footer {
+  margin-top: 20px;
+  text-align: center;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .settings-grid {
+    grid-template-columns: 1fr;
+  }
+}

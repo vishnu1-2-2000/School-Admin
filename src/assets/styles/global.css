@@ -1,0 +1,12 @@
+/* src/assets/styles/global.css */
+/* Global styles can be placed here if needed, e.g., resets or variables */
+:root {
+  --primary-color: #3182ce;
+  --positive-change: #48bb78;
+  --warning-color: #ecc94b;
+  --error-color: #f56565;
+}
+
+* {
+  box-sizing: border-box;
+}

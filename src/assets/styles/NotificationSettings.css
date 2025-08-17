@@ -1,0 +1,22 @@
+/* src/components/settings/NotificationSettings.css */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  gap: 12px; /* Consistent spacing between checkbox and label */
+}
+
+.checkbox-group input[type="checkbox"] {
+  margin: 0; /* Reset default browser margins */
+  width: 16px; /* Consistent checkbox size */
+  height: 16px;
+  cursor: pointer;
+  vertical-align: middle; /* Ensure vertical alignment with text */
+}
+
+.checkbox-group label {
+  font-size: 14px;
+  color: #4b5563; /* Match the color scheme from your settings CSS */
+  line-height: 1.5; /* Ensure text aligns well with checkbox */
+  cursor: pointer; /* Make label clickable */
+}

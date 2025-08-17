@@ -1,0 +1,318 @@
+.leaderboard-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: 'Montserrat', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.leaderboard-page h1 {
+  font-size: 32px;
+  color: #1a2a6c;
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.leaderboard-page p {
+  color: #4a5e82;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 16px;
+  font-style: italic;
+}
+
+.leaderboard-page__filter-card {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.leaderboard-page__filter-section {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap; /* Ensure items stay in a single row */
+}
+
+.leaderboard-page__search-input {
+  padding: 12px 20px;
+  width: 250px;
+  border: 2px solid #3498db;
+  border-radius: 25px;
+  font-size: 14px;
+  outline: none;
+  box-shadow: 0 4px 10px rgba(52, 152, 219, 0.2);
+  background: #fff;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.leaderboard-page__search-input:focus {
+  border-color: #2980b9;
+  box-shadow: 0 6px 15px rgba(41, 128, 185, 0.3);
+}
+
+.leaderboard-page__select-box {
+  padding: 12px 20px;
+  border: 2px solid #3498db;
+  border-radius: 25px;
+  font-size: 14px;
+  outline: none;
+  box-shadow: 0 4px 10px rgba(52, 152, 219, 0.2);
+  background: #fff;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.leaderboard-page__select-box:focus {
+  border-color: #2980b9;
+  box-shadow: 0 6px 15px rgba(41, 128, 185, 0.3);
+}
+
+.leaderboard-page__filter-button {
+  padding: 12px 25px;
+  border: 2px solid #3498db;
+  border-radius: 25px;
+  /* background: #ffffff; */
+  font-size: 14px;
+  /* cursor: pointer;
+  transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 10px rgba(52, 152, 219, 0.2); */
+}
+
+/* .leaderboard-page__filter-button:hover {
+  background: #3498db;
+  color: #fff;
+  border-color: #2980b9;
+  transform: translateY(-2px);
+} */
+
+.leaderboard-page__top-students {
+  flex-grow: 1;
+  margin-bottom: 40px;
+}
+
+.leaderboard-page__student-card {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  background: #ffffff;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.leaderboard-page__student-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.leaderboard-page__rank {
+  font-weight: 700;
+  color: #e74c3c;
+  margin-right: 15px;
+  font-size: 20px;
+  min-width: 30px;
+  text-align: center;
+  background: #f39c12;
+  padding: 5px 10px;
+  border-radius: 50%;
+  color: #fff;
+}
+
+.leaderboard-page__student-content {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.leaderboard-page__student-image {
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  margin-right: 15px;
+  border: 3px solid #3498db;
+}
+
+.leaderboard-page__student-info {
+  flex-grow: 1;
+}
+
+.leaderboard-page__student-name {
+  margin: 0;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.leaderboard-page__student-details {
+  display: block;
+  color: #7f8c8d;
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.leaderboard-page__student-stats {
+  display: flex;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.leaderboard-page__view-button {
+  background: linear-gradient(45deg, #e74c3c, #c0392b);
+  color: #fff;
+  border: none;
+  padding: 6px 10px; /* Reduced size */
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: transform 0.3s ease, background 0.3s ease;
+  box-shadow: 0 2px 6px rgba(231, 76, 60, 0.3);
+}
+
+.leaderboard-page__view-button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #c0392b, #e74c3c);
+}
+
+.leaderboard-page__highlight-section {
+  margin-top: 40px;
+}
+
+.leaderboard-page__highlight-title {
+  font-size: 20px;
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.leaderboard-page__highlight-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.leaderboard-page__highlight-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 250px;
+}
+
+.leaderboard-page__highlight-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.leaderboard-page__highlight-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.leaderboard-page__highlight-subtitle {
+  margin: 0 0 10px 0;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.leaderboard-page__highlight-icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: #e74c3c;
+  text-shadow: 0 2px 4px rgba(231, 76, 60, 0.3);
+}
+
+.leaderboard-page__student-name {
+  margin: 0 0 5px 0;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .leaderboard-page {
+    padding: 15px;
+    max-width: 100%;
+  }
+
+  .leaderboard-page__filter-section {
+    flex-direction: row; /* Keep items in a single row */
+    flex-wrap: nowrap; /* Prevent wrapping */
+    gap: 10px;
+    overflow-x: auto; /* Allow horizontal scrolling if needed */
+    padding: 10px 0;
+  }
+
+  .leaderboard-page__search-input,
+  .leaderboard-page__select-box,
+  .leaderboard-page__filter-button {
+    flex: 0 0 auto; /* Prevent items from shrinking or growing */
+    min-width: 120px; /* Ensure items have a minimum width */
+    font-size: 12px; /* Slightly smaller font for mobile */
+    padding: 8px 15px; /* Reduced padding for mobile */
+  }
+
+  .leaderboard-page__search-input {
+    min-width: 150px; /* Slightly larger for search input */
+  }
+
+  .leaderboard-page__student-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .leaderboard-page__rank {
+    margin-bottom: 10px;
+  }
+
+  .leaderboard-page__student-image {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  .leaderboard-page__student-info {
+    margin-bottom: 10px;
+  }
+
+  .leaderboard-page__student-stats {
+    flex-direction: column;
+    margin-left: 0;
+    align-items: flex-end;
+  }
+
+  .leaderboard-page__view-button {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .leaderboard-page__highlight-cards {
+    grid-template-columns: 1fr;
+  }
+}
